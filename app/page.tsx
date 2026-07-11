@@ -706,7 +706,7 @@ useEffect(() => {
 
             <article className="group relative min-h-[280px] overflow-hidden rounded-[28px] sm:min-h-[340px] lg:col-span-5">
               <Image
-  src="/recepcion-sentidos.jpg"
+  src="/espacio-3.jpg"
   alt="Recepción de Sentidos"
   fill
   sizes="(max-width: 1024px) 100vw, 42vw"
@@ -722,7 +722,7 @@ useEffect(() => {
 
             <article className="group relative min-h-[280px] overflow-hidden rounded-[28px] sm:min-h-[340px] lg:col-span-5">
               <Image
-  src="/espacio-3.jpg"
+  src="/box-2-sentidos.jpg"
   alt="Recepción de Sentidos"
   fill
   sizes="(max-width: 1024px) 100vw, 42vw"
