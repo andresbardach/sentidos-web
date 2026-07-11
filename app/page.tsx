@@ -722,7 +722,7 @@ useEffect(() => {
 
             <article className="group relative min-h-[280px] overflow-hidden rounded-[28px] sm:min-h-[340px] lg:col-span-5">
               <Image
-  src="/recepcion-sentidos.jpg"
+  src="/espacio-3.jpg"
   alt="Recepción de Sentidos"
   fill
   sizes="(max-width: 1024px) 100vw, 42vw"
@@ -1144,7 +1144,7 @@ useEffect(() => {
   className="group relative min-h-[340px] overflow-hidden rounded-[30px] text-left sm:min-h-[430px] lg:col-span-7 lg:row-span-2 lg:min-h-[760px]"
 >
         <Image
-  src="/recepcion-sentidos.jpg"
+  src="/entrada-sentidos.jpg"
   alt="Recepción de Sentidos"
   fill
   sizes="(max-width: 1024px) 100vw, 42vw"
@@ -1211,7 +1211,7 @@ useEffect(() => {
   className="group relative min-h-[300px] overflow-hidden rounded-[30px] text-left sm:min-h-[360px] lg:col-span-5"
 >
         <Image
-  src="/recepcion-sentidos.jpg"
+  src="/sala-espera-1.jpg"
   alt="Recepción de Sentidos"
   fill
   sizes="(max-width: 1024px) 100vw, 42vw"
@@ -1245,7 +1245,7 @@ useEffect(() => {
   className="group relative min-h-[310px] overflow-hidden rounded-[28px] text-left"
 >
   <Image
-  src="/recepcion-sentidos.jpg"
+  src="/box-1-sentidos.jpg"
   alt="Recepción de Sentidos"
   fill
   sizes="(max-width: 1024px) 100vw, 42vw"
@@ -1277,7 +1277,7 @@ useEffect(() => {
   className="group relative min-h-[310px] overflow-hidden rounded-[28px] text-left"
 >
         <Image
-  src="/recepcion-sentidos.jpg"
+  src="/box-2-sentidos.jpg"
   alt="Recepción de Sentidos"
   fill
   sizes="(max-width: 1024px) 100vw, 42vw"
@@ -1309,7 +1309,7 @@ useEffect(() => {
   className="group relative min-h-[310px] overflow-hidden rounded-[28px] text-left md:col-span-2 lg:col-span-1"
 >
         <Image
-  src="/recepcion-sentidos.jpg"
+  src="/sala-espera-2.jpg"
   alt="Recepción de Sentidos"
   fill
   sizes="(max-width: 1024px) 100vw, 42vw"
