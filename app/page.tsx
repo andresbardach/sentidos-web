@@ -960,8 +960,10 @@ useEffect(() => {
     {/* Separador */}
     <div className="my-20 h-px bg-white/10" />
 
+    <div className="grid items-start gap-10 lg:grid-cols-2 lg:gap-16"></div>
+
     {/* Galería Velvet */}
-<div className="order-2 grid grid-cols-2 gap-4 lg:order-1">
+<div className="order-2 grid grid-cols-2 gap-4">
   {/* Velvet foto 1 */}
   <button
     type="button"
@@ -1018,7 +1020,7 @@ useEffect(() => {
 </div>
 
       {/* Texto Velvet */}
-      <div className="order-1 lg:order-2">
+      <div className="order-1">
         <p className="text-[10px] uppercase tracking-[0.35em] text-[#d1b69f]">
           Tratamientos corporales
         </p>
