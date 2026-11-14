@@ -796,6 +796,44 @@ useEffect(() => {
         </div>
       </div>
 
+      {/* Modalidades de alquiler */}
+      <div className="mt-10 grid gap-4 sm:grid-cols-3">
+        {[
+          {
+            modalidad: "Por hora",
+            precio: "$8.000",
+            unidad: "por hora",
+            detalle: "Mínimo 2 horas. Sujeto a disponibilidad. No incluye equipos estéticos.",
+          },
+          {
+            modalidad: "Media jornada compartida",
+            precio: "$20.000",
+            unidad: "por profesional",
+            detalle: "Dos profesionales comparten la jornada, sujeto a disponibilidad de la otra media jornada.",
+          },
+          {
+            modalidad: "Jornada completa",
+            precio: "$40.000",
+            unidad: "por día",
+            detalle: "De 8:00 a 22:00 hs. Alquiler individual del box.",
+          },
+        ].map((opcion) => (
+          <article
+            key={opcion.modalidad}
+            className="rounded-[24px] border border-[#d1b69f]/35 bg-[#fcfaf7] p-5 shadow-sm"
+          >
+            <h3 className="text-sm font-medium text-[#6f5949]">{opcion.modalidad}</h3>
+            <p className="font-title mt-3 text-3xl text-[#292521]">{opcion.precio}</p>
+            <p className="mt-1 text-xs text-black/55">{opcion.unidad}</p>
+            <p className="mt-4 text-sm leading-6 text-black/65">{opcion.detalle}</p>
+          </article>
+        ))}
+      </div>
+
+      <p className="mt-5 text-sm leading-6 text-black/60">
+        Reserva con seña de $10.000. Coordinamos una visita previa para que conozcas el espacio.
+      </p>
+
       <a
         href="https://wa.me/5493517510039"
         target="_blank"
@@ -1412,7 +1450,7 @@ useEffect(() => {
               </p>
 
               <p className="mt-1 text-sm leading-6 text-black/55">
-                De 9:00 a 20:00 horas
+                De 8:00 a 22:00 horas
               </p>
             </div>
           </div>
