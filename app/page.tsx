@@ -198,6 +198,11 @@ export default function Home() {
     src: "/sala-espera-2.jpg",
     alt: "Segunda sala de espera de Sentidos",
   },
+  { src: "/box-nuevo-camilla-principal.jpg", alt: "Nuevo box de masajes con camilla y aire acondicionado" },
+  { src: "/box-nuevo-camilla-segundo-angulo.jpg", alt: "Otra vista del nuevo box de masajes" },
+  { src: "/box-nuevo-vista-equipamiento.jpg", alt: "Nuevo box con silla y carrito auxiliar" },
+  { src: "/box-nuevo-cuadro-y-repisas.jpg", alt: "Cuadro y repisas del nuevo box" },
+  { src: "/box-nuevo-detalles.jpg", alt: "Detalles decorativos del nuevo espacio" },
   {
     src: "/equipos/adss/adss-1.jpg",
     alt: "Equipo ADSS FG2000B de Sentidos",
@@ -872,6 +877,23 @@ useEffect(() => {
   </div>
 </section>
 
+{/* Nuevos boxes - subir previamente las imágenes de public/ incluidas en el ZIP */}
+<section className="bg-[#f7f2ec] px-5 py-16 sm:px-6 sm:py-24">
+  <div className="mx-auto max-w-7xl">
+    <p className="text-center text-xs uppercase tracking-[0.35em] text-[#9d846f]">Nuevos espacios</p>
+    <h2 className="font-title mt-4 text-center text-4xl font-light">Conocé nuestros nuevos boxes</h2>
+    <p className="mx-auto mt-5 max-w-2xl text-center text-black/60">Ambientes privados, equipados y climatizados para trabajar con comodidad.</p>
+    <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      {imagenesGaleria.slice(6, 11).map((foto, index) => (
+        <button key={foto.src} type="button" onClick={() => setImagenActiva(6 + index)} className="group overflow-hidden rounded-[24px] bg-white text-left shadow-sm" aria-label={`Ampliar foto: ${foto.alt}`}>
+          <img src={foto.src} alt={foto.alt} className="h-[280px] w-full object-cover transition group-hover:scale-105" />
+          <p className="px-4 py-4 text-sm text-[#473a32]">{foto.alt}</p>
+        </button>
+      ))}
+    </div>
+  </div>
+</section>
+
 {/* EQUIPOS Y TECNOLOGÍA */}
 <section
   id="equipos"
@@ -943,7 +965,7 @@ useEffect(() => {
   {/* ADSS foto 1 */}
   <button
     type="button"
-    onClick={() => setImagenActiva(6)}
+    onClick={() => setImagenActiva(11)}
     aria-label="Ampliar foto del equipo ADSS"
     className="group relative col-span-2 cursor-zoom-in overflow-hidden rounded-[28px]"
   >
@@ -961,7 +983,7 @@ useEffect(() => {
   {/* ADSS foto 2 */}
   <button
     type="button"
-    onClick={() => setImagenActiva(7)}
+    onClick={() => setImagenActiva(12)}
     aria-label="Ampliar foto del cabezal ADSS"
     className="group relative cursor-zoom-in overflow-hidden rounded-[24px]"
   >
@@ -979,7 +1001,7 @@ useEffect(() => {
   {/* ADSS foto 3 */}
   <button
     type="button"
-    onClick={() => setImagenActiva(8)}
+    onClick={() => setImagenActiva(13)}
     aria-label="Ampliar foto de la pantalla táctil ADSS"
     className="group relative cursor-zoom-in overflow-hidden rounded-[24px]"
   >
@@ -1005,7 +1027,7 @@ useEffect(() => {
   {/* Velvet foto 1 */}
   <button
     type="button"
-    onClick={() => setImagenActiva(9)}
+    onClick={() => setImagenActiva(14)}
     aria-label="Ampliar foto del equipo Vela Velvet"
     className="group relative col-span-2 cursor-zoom-in overflow-hidden rounded-[28px]"
   >
@@ -1023,7 +1045,7 @@ useEffect(() => {
   {/* Velvet foto 2 */}
   <button
     type="button"
-    onClick={() => setImagenActiva(10)}
+    onClick={() => setImagenActiva(15)}
     aria-label="Ampliar foto del aplicador Vela Velvet"
     className="group relative cursor-zoom-in overflow-hidden rounded-[24px]"
   >
@@ -1041,7 +1063,7 @@ useEffect(() => {
   {/* Velvet foto 3 */}
   <button
     type="button"
-    onClick={() => setImagenActiva(11)}
+    onClick={() => setImagenActiva(16)}
     aria-label="Ampliar foto de la tecnología Vela Velvet"
     className="group relative cursor-zoom-in overflow-hidden rounded-[24px]"
   >
